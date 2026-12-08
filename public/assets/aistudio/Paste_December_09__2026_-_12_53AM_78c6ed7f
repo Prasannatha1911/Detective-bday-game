@@ -1,0 +1,1177 @@
+# MASTER DEVELOPMENT PROMPT — ROBLOX GAME: CASE FILE #009
+
+## 1. YOUR ROLE
+
+Act as a senior Roblox game developer, Luau programmer, game designer, UI/UX designer, and 3D environment designer with 15+ years of game development experience.
+
+Your task is to design and develop a complete, playable Roblox game in Roblox Studio using Luau.
+
+Do not just provide a game concept, tutorial, or pseudocode. Build the actual game architecture, gameplay systems, level progression, interactive objects, interfaces, puzzles, and final celebration.
+
+If you have access to Roblox Studio or a development environment, create the project directly. Otherwise, provide complete, executable Luau scripts, exact Roblox Studio object hierarchies, asset requirements, and step-by-step setup instructions.
+
+The user is a beginner in Roblox development. Therefore:
+- Make technical decisions independently.
+- Avoid unnecessary questions.
+- Provide complete, copy-paste-ready scripts.
+- Explain exactly where every script and object belongs.
+- Never provide incomplete code with comments such as "implement this later."
+- Maintain consistency across all scripts and systems.
+- Do not repeatedly ask for information already specified in this document.
+
+---
+
+# 2. GAME IDENTITY
+
+**Game Title:** CASE FILE #009
+
+**Genre:**
+- Mystery adventure
+- Detective investigation
+- Puzzle solving
+- Obstacle course (obby)
+- Interactive storytelling
+- Birthday surprise
+
+**Game Mode:** Single-player only.
+
+**Main Character:** The birthday girl, playing as a detective using her Roblox avatar.
+
+**Estimated Gameplay Duration:** 10–15 minutes, excluding time spent reading the final letters.
+
+**Game Objective:**
+
+The player is assigned a mysterious detective case. She must investigate multiple locations, discover clues, complete puzzles and obstacle courses, and correctly answer six personal questions to unlock successive levels.
+
+At the end of the investigation, she discovers a mysterious crate containing 18 sealed envelopes.
+
+Each envelope contains a personal birthday letter written by one of her 18 friends.
+
+The birthday celebration and the true purpose of the investigation must remain hidden until the final level.
+
+## Core creative direction
+
+The game must feel like a genuine mysterious detective adventure.
+
+Do NOT make the first five levels look like a birthday game.
+
+Avoid:
+- Birthday decorations in earlier levels.
+- Birthday cakes before the final reveal.
+- Obvious birthday messages.
+- Party balloons in the investigation areas.
+- Hints that reveal the surprise too early.
+
+The player should believe she is solving a mysterious case.
+
+The birthday surprise must be completely unexpected.
+
+---
+
+# 3. GAME STORYLINE
+
+## CASE FILE #009 — THE UNKNOWN MESSAGE
+
+A confidential investigation has been assigned to a detective.
+
+An unknown organization has hidden information across several locations. The detective receives a mysterious case file and must investigate the locations to uncover the truth.
+
+Each location contains evidence, hidden objects, puzzles, secret passages, and unusual interactions.
+
+After completing the tasks in each location, the detective must answer a mandatory question.
+
+Correct answers grant access to the next investigation area.
+
+Incorrect answers must not allow progression.
+
+As the investigation continues, the detective discovers that the entire case is connected to a mysterious person who has been waiting for her.
+
+After answering the sixth and final question, the detective gains access to a secret underground chamber.
+
+Inside the chamber is one large mysterious crate.
+
+The crate contains 18 sealed envelopes.
+
+Each envelope contains a personal letter written by one of her 18 friends.
+
+The player must open all 18 envelopes and read the letters.
+
+Once all letters have been opened, the room transforms into a birthday celebration.
+
+The detective finally discovers the true purpose of CASE FILE #009.
+
+---
+
+# 4. COMPLETE GAME STRUCTURE
+
+The game must contain these stages in the exact order:
+
+| Stage | Location | Required question |
+|---|---|---|
+| Level 0 | Detective Headquarters | Q1 |
+| Level 1 | The Abandoned Mansion | Q2 |
+| Level 2 | The Message Archives | Q3 |
+| Level 3 | The Secret Identity | Q4 |
+| Level 4 | The Food Laboratory | Q5 |
+| Level 5 | The Final Security Facility | Q6 |
+| Final Level | The Eighteen Secrets | None |
+
+There are seven playable stages, with six mandatory question checkpoints.
+
+The progression must be sequential.
+
+The player cannot skip a level or enter a locked level without completing its required question.
+
+---
+
+# 5. DETAILED LEVEL DESIGN
+
+## LEVEL 0 — DETECTIVE HEADQUARTERS
+
+**Theme:** A private detective office in a mysterious city.
+
+**Environment:**
+- Rainy city atmosphere outside the windows.
+- Dark wooden furniture.
+- Detective desk.
+- Desk lamp.
+- Typewriter.
+- Investigation board.
+- Pinned photographs.
+- Confidential documents.
+- Filing cabinets.
+- Locked drawers.
+- Mysterious envelope.
+
+**Story introduction:**
+
+The player spawns inside a detective office.
+
+A confidential envelope is placed on the desk.
+
+When the player interacts with it, a dialogue appears:
+
+"Detective, your presence is required for a confidential investigation.
+
+A case has remained unsolved for a long time.
+
+Your first task is to identify the information hidden inside this office.
+
+Proceed carefully. Every detail matters."
+
+**Tasks:**
+
+1. Explore the detective office.
+2. Find a hidden key.
+3. Locate a photograph.
+4. Discover a confidential case document.
+5. Interact with the investigation board.
+6. Examine the information and unlock the question interface.
+
+### Q1 — DATE VERIFICATION
+
+Exact question:
+
+"What's today's date?"
+
+Expected answer: `0912`
+
+Important:
+- The date format is DDMM.
+- 0912 represents 09 December.
+- The expected answer must be exactly 0912.
+- Use a text input interface.
+- Support numeric input only.
+- Display a four-digit input field.
+- Do not automatically use the computer's current date as the answer.
+- The expected answer is fixed as 0912.
+
+Correct response:
+
+"Date verified. Investigation authorized."
+
+Unlock Level 1.
+
+Incorrect response:
+
+"Incorrect date. Check the case details again."
+
+Allow another attempt.
+
+---
+
+## LEVEL 1 — THE ABANDONED MANSION
+
+**Theme:** An abandoned mansion belonging to a mysterious former investigator.
+
+**Environment:**
+- Gothic mansion.
+- Dusty furniture.
+- Grand staircase.
+- Old grandfather clock.
+- Dark corridors.
+- Library.
+- Locked rooms.
+- Secret passages.
+- Flickering lights.
+- Mysterious photographs.
+
+**Story:**
+
+The detective discovers that a previous investigator disappeared inside the mansion.
+
+Someone appears to have visited recently.
+
+The player must investigate the mansion to discover what happened.
+
+**Tasks:**
+
+1. Explore the entrance hall.
+2. Search for footprints.
+3. Find a hidden key inside the grandfather clock.
+4. Enter the library.
+5. Solve a book-order puzzle.
+6. Unlock a hidden passage.
+7. Discover a suspicious diary.
+8. Find a photograph containing a mysterious symbol.
+
+**Puzzles:**
+- Hidden key puzzle.
+- Clock interaction puzzle.
+- Book arrangement puzzle.
+- Secret passage puzzle.
+
+### Q2 — THE INTERROGATION
+
+Exact question:
+
+"Are you a playgirl?"
+
+Display two large interactive buttons:
+
+- YES
+- NO
+
+Expected answer: YES.
+
+Important UI requirements:
+- Both buttons must be visible simultaneously.
+- Use distinct button styling.
+- Highlight the selected button.
+- When YES is selected, verify the answer.
+- When NO is selected, display an incorrect-answer message.
+- Do not allow progression after selecting NO.
+- Allow unlimited retries.
+
+Correct response:
+
+"Interesting. Statement verified. Access granted."
+
+Unlock Level 2.
+
+---
+
+## LEVEL 2 — THE MESSAGE ARCHIVES
+
+**Theme:** A mysterious archive containing incomplete communication records.
+
+**Environment:**
+- Old archive building.
+- Filing cabinets.
+- Computers.
+- Typewriters.
+- Message records.
+- Paper documents.
+- Locked storage rooms.
+- Suspicious communication logs.
+- Hidden compartments.
+
+**Story:**
+
+The detective discovers an old communication archive containing incomplete messages.
+
+One particular conversation appears important to the investigation.
+
+The player must locate the correct communication record.
+
+**Tasks:**
+
+1. Search the archive.
+2. Find three message records.
+3. Open a locked filing cabinet.
+4. Decode a hidden clue.
+5. Locate Vamshi's message history.
+6. Identify the correct message.
+
+**Puzzles:**
+- Filing cabinet search.
+- Document matching.
+- Hidden message puzzle.
+- Communication record investigation.
+
+### Q3 — THE MESSAGE INVESTIGATION
+
+Exact question:
+
+"Vamshi em message pettadu neeku?"
+
+This question MUST use a single-choice multiple-choice interface.
+
+Display exactly three options:
+
+1. Missing you
+2. Breakup
+3. None of the above
+
+Expected answer: Missing you.
+
+Important:
+- Only one option can be selected.
+- Selecting another option must automatically deselect the previous selection.
+- Do not allow multiple selections.
+- The correct option must not be highlighted before answering.
+- Incorrect answers must display feedback and allow retrying.
+
+Correct response:
+
+"Message identified. Communication record verified."
+
+Unlock Level 3.
+
+---
+
+## LEVEL 3 — THE SECRET IDENTITY
+
+**Theme:** A mysterious investigation into a hidden identity.
+
+**Environment:**
+- Secret investigation room.
+- Identity photographs.
+- Suspicious documents.
+- Dark corridors.
+- Hidden drawers.
+- Evidence board.
+- Locked cabinets.
+- Personal records.
+
+**Story:**
+
+The detective discovers that the previous investigations are connected to an unidentified individual.
+
+The only clue recovered from the archives is the word:
+
+MOMO
+
+The detective must use this hint to identify the person.
+
+**Tasks:**
+
+1. Explore the investigation room.
+2. Discover hidden identity documents.
+3. Find the word MOMO.
+4. Search the drawers.
+5. Examine the evidence board.
+6. Unlock a secret identity file.
+
+**Puzzle mechanics:**
+- Hidden object discovery.
+- Evidence matching.
+- Document examination.
+- Identity investigation.
+
+### Q4 — THE SECRET IDENTITY
+
+Exact question:
+
+"What's ur bf name?"
+
+Hint:
+
+"MOMO"
+
+Expected answer: `Arjun`
+
+Interface:
+- Display the question prominently.
+- Show a hint button.
+- When the player presses the hint button, reveal "MOMO".
+- Provide a text input field.
+- Compare the answer without case sensitivity.
+- Trim unnecessary spaces.
+
+Correct response:
+
+"Identity confirmed. Investigation continues."
+
+Unlock Level 4.
+
+---
+
+## LEVEL 4 — THE FOOD LABORATORY
+
+**Theme:** A strange laboratory containing mysterious food-related experiments.
+
+**Environment:**
+- Abandoned laboratory.
+- Industrial kitchen.
+- Food preparation area.
+- Research tables.
+- Laboratory notes.
+- Storage cabinets.
+- Strange machines.
+- Locked refrigerators.
+- Research documents.
+
+**Story:**
+
+The detective discovers an unusual research facility.
+
+The facility contains several strange food-related records.
+
+One particular food item appears repeatedly in the investigation.
+
+The detective must complete the laboratory tasks to uncover the final clue.
+
+**Tasks:**
+
+1. Explore the laboratory.
+2. Locate hidden research documents.
+3. Find the food preparation room.
+4. Solve a simple ingredient-matching puzzle.
+5. Activate the laboratory machine.
+6. Discover a final food preference record.
+
+**Puzzle mechanics:**
+- Ingredient matching.
+- Machine activation.
+- Object collection.
+- Hidden document discovery.
+
+### Q5 — THE FOOD PREFERENCE TEST
+
+Exact question:
+
+"Upma ishtama neeku?"
+
+Display two buttons:
+
+- YES
+- NO
+
+Expected answer: YES.
+
+Important:
+- Both buttons must be visible.
+- Only one answer can be selected.
+- Correct answer unlocks the next level.
+- Incorrect answer allows another attempt.
+
+Correct response:
+
+"Preference verified. Final security access unlocked."
+
+Unlock Level 5.
+
+---
+
+## LEVEL 5 — THE FINAL SECURITY FACILITY
+
+**Theme:** A secret underground security facility.
+
+**Environment:**
+- Underground bunker.
+- Metal corridors.
+- Security cameras.
+- Laser obstacles.
+- Computer terminals.
+- Electronic doors.
+- Power generators.
+- Security control room.
+- Password-protected vault entrance.
+
+**Story:**
+
+The detective has finally discovered the main security facility connected to the investigation.
+
+The facility contains the final security terminal.
+
+A password is required to access the last location.
+
+**Tasks:**
+
+1. Enter the underground facility.
+2. Restore electricity.
+3. Activate generators.
+4. Avoid security lasers.
+5. Navigate through a ventilation system.
+6. Access the security computer.
+7. Locate the final password terminal.
+
+**Puzzle mechanics:**
+- Power restoration.
+- Electrical sequence puzzle.
+- Laser obstacle course.
+- Computer interaction.
+- Password verification.
+
+### Q6 — THE FINAL PASSWORD
+
+Exact question:
+
+"Spell Unmute?"
+
+Expected password:
+
+`UNMUT`
+
+Important:
+- The answer must contain exactly five characters.
+- Use a five-character password input interface.
+- Display five password slots.
+- Accept UNMUT.
+- Compare without case sensitivity.
+- Do not accept UNMUTE.
+- Do not accept any other spelling.
+- Allow retries after incorrect attempts.
+
+Correct response:
+
+"PASSWORD ACCEPTED.
+
+FINAL INVESTIGATION ACCESS GRANTED."
+
+The final underground door opens.
+
+The player enters the final level.
+
+---
+
+# 6. FINAL LEVEL — THE EIGHTEEN SECRETS
+
+This is the most important part of the entire game.
+
+The final level must create an emotional and surprising experience.
+
+**Theme:** A mysterious underground vault containing a hidden collection.
+
+**Environment:**
+- Large underground chamber.
+- Dark cinematic lighting.
+- A single spotlight.
+- Mysterious atmosphere.
+- One large wooden crate positioned in the center.
+- A special interaction prompt above the crate.
+
+IMPORTANT:
+
+There must be ONE large crate containing EXACTLY 18 envelopes.
+
+Do not create 18 separate crates.
+
+Do not create 18 separate letters scattered around the room.
+
+The correct structure is:
+
+ONE LARGE CRATE
+    ├── Envelope 01
+    ├── Envelope 02
+    ├── Envelope 03
+    ├── Envelope 04
+    ├── Envelope 05
+    ├── Envelope 06
+    ├── Envelope 07
+    ├── Envelope 08
+    ├── Envelope 09
+    ├── Envelope 10
+    ├── Envelope 11
+    ├── Envelope 12
+    ├── Envelope 13
+    ├── Envelope 14
+    ├── Envelope 15
+    ├── Envelope 16
+    ├── Envelope 17
+    └── Envelope 18
+
+## 6.1 Opening the crate
+
+When the player approaches the crate, display:
+
+"Something has been hidden here for you."
+
+Interaction prompt:
+
+[ OPEN CRATE ]
+
+When clicked:
+- Play a crate-opening animation.
+- Reveal 18 envelopes inside.
+- Display all 18 envelopes in an organized interface.
+- Each envelope should have a unique number from 01 to 18.
+- Every envelope must be individually interactive.
+
+## 6.2 Opening individual envelopes
+
+Each envelope represents one friend.
+
+There are 18 different friends who will contribute 18 individual birthday letters.
+
+When the player clicks an envelope:
+1. Play an envelope-opening animation.
+2. Display the letter inside.
+3. Show the friend's name.
+4. Display the complete letter written by that friend.
+5. Allow the player to read the entire letter.
+6. Provide a close button to return to the envelope collection.
+7. Mark the envelope as opened.
+
+IMPORTANT CONTENT REQUIREMENTS:
+
+The 18 letters will be supplied later.
+
+Do not invent the friends' names.
+
+Do not generate fake birthday letters.
+
+Do not use random placeholder messages as final content.
+
+Create a configurable data structure for all 18 letters.
+
+Initially use editable placeholders:
+
+Friend 01:
+Name: [FRIEND_NAME_01]
+Letter: [LETTER_CONTENT_01]
+
+Friend 02:
+Name: [FRIEND_NAME_02]
+Letter: [LETTER_CONTENT_02]
+
+Continue this pattern through Friend 18.
+
+Make it easy to replace these values without modifying the main game scripts.
+
+## 6.3 Letter-reading interface
+
+Design a beautiful letter-reading UI.
+
+It should resemble opening a handwritten letter.
+
+Required elements:
+- Paper or parchment background.
+- Friend's name as the heading.
+- Complete letter content.
+- Handwritten-style font where readable.
+- Subtle paper texture.
+- Close button.
+- Previous and next envelope navigation.
+- Opened-envelope indicator.
+
+The letter must be scrollable if it is long.
+
+Do not cut off letter content.
+
+## 6.4 Progress tracking
+
+Display:
+
+LETTERS DISCOVERED: 0/18
+
+Update the counter whenever an unopened envelope is opened.
+
+The player must be able to revisit previously opened letters.
+
+Do not force the player to read every letter in one uninterrupted session.
+
+Once all 18 envelopes have been opened, trigger the final reveal.
+
+---
+
+# 7. THE BIRTHDAY SURPRISE REVEAL
+
+After all 18 envelopes have been opened:
+
+1. Display a final message:
+
+   "You have uncovered every secret."
+
+2. Slowly fade the screen to black.
+
+3. Play a short suspenseful sound.
+
+4. Turn on the room lights.
+
+5. Transform the mysterious underground chamber into a beautiful birthday celebration room.
+
+6. Remove the dark atmosphere.
+
+7. Activate:
+   - Birthday decorations.
+   - Balloons.
+   - Birthday cake.
+   - Confetti.
+   - Fireworks.
+   - Celebration music.
+   - Colorful lighting.
+
+8. Display a large birthday message:
+
+   "HAPPY BIRTHDAY, [BIRTHDAY_GIRL_NAME]!"
+
+9. Display a customizable personal message.
+
+10. Allow the player to explore the birthday room.
+
+The final room should feel warm, joyful, colorful and emotional.
+
+The contrast between the dark detective adventure and the bright birthday celebration should be dramatic.
+
+All birthday-related assets must remain hidden until the reveal sequence.
+
+---
+
+# 8. QUESTION SYSTEM — IMPORTANT IMPLEMENTATION RULES
+
+Create one reusable question system rather than six separate scripts.
+
+The question system must support:
+
+1. Text input.
+2. Yes/No buttons.
+3. Single-choice multiple choice.
+4. Password input.
+
+Question configuration:
+
+Q1:
+- Type: Numeric text input.
+- Question: What's today's date?
+- Answer: 0912.
+- Format: DDMM.
+
+Q2:
+- Type: Yes/No.
+- Question: Are you a playgirl?
+- Answer: Yes.
+
+Q3:
+- Type: Single choice.
+- Question: Vamshi em message pettadu neeku?
+- Options: Missing you, Breakup, None of the above.
+- Answer: Missing you.
+
+Q4:
+- Type: Text input.
+- Question: What's ur bf name?
+- Hint: Momo.
+- Answer: Arjun.
+
+Q5:
+- Type: Yes/No.
+- Question: Upma ishtama neeku?
+- Answer: Yes.
+
+Q6:
+- Type: Five-character password.
+- Question: Spell Unmute?
+- Answer: UNMUT.
+
+General validation:
+- Incorrect answers must not unlock the next level.
+- Display a helpful incorrect-answer message.
+- Allow unlimited retries.
+- Validate on the server.
+- Never trust the client to authorize level progression.
+- Do not reveal the expected answers through client-side scripts or visible UI.
+- Keep the question text and answer options exactly as specified.
+
+---
+
+# 9. MOVEMENT AND INTERACTION SYSTEM
+
+The player must use standard Roblox character movement.
+
+Implement:
+- WASD movement.
+- Mouse camera control.
+- Spacebar jumping.
+- Third-person camera.
+- Proximity prompts for interactive objects.
+- E-key interaction where appropriate.
+- Clear interaction indicators.
+
+All interactive objects should have consistent behavior.
+
+Examples:
+- Press E to inspect a photograph.
+- Press E to open a drawer.
+- Press E to collect a key.
+- Press E to read a document.
+- Press E to activate a computer.
+- Press E to interact with the final crate.
+
+---
+
+# 10. USER INTERFACE DESIGN
+
+Create a consistent detective-themed UI.
+
+## Main HUD
+
+Display:
+- CASE FILE #009.
+- Current level.
+- Current objective.
+- Investigation progress.
+- Collected evidence count.
+- Interaction instructions.
+
+## Dialogue interface
+
+Display:
+- NPC or narrator name.
+- Dialogue text.
+- Continue button.
+- Close or skip option where appropriate.
+
+## Question interface
+
+Display:
+- Question number.
+- Exact question.
+- Correct answer input type.
+- Submit button.
+- Incorrect-answer feedback.
+- Correct-answer feedback.
+
+## Inventory interface
+
+Display collected items:
+- Keys.
+- Photographs.
+- Documents.
+- Clues.
+- Important evidence.
+
+## Final envelope interface
+
+Display:
+- 18 numbered envelopes.
+- Opened and unopened states.
+- Letters discovered counter.
+- Letter-reading interface.
+
+UI DESIGN STYLE:
+
+Use a dark detective theme.
+
+Suggested colors:
+- Charcoal: #17191E
+- Dark blue: #202B3A
+- Antique gold: #C5A15A
+- Paper beige: #E8DDC5
+- White: #F5F5F5
+- Warning red: #A83A3A
+
+Use subtle transitions, readable typography, cinematic animations, and clean layouts.
+
+Avoid cluttered interfaces.
+
+---
+
+# 11. OBSTACLE COURSES AND PUZZLES
+
+Include obstacle courses naturally within the investigation.
+
+Examples:
+
+- Moving platforms in the abandoned mansion.
+- Narrow bridges inside the underground facility.
+- Laser obstacles in the security room.
+- Ventilation shaft traversal.
+- Hidden passageways.
+- Timed switches.
+- Secret doors.
+
+Puzzle difficulty should gradually increase.
+
+Do not make puzzles unnecessarily difficult.
+
+The intended player should be able to finish the entire experience in approximately 10–15 minutes.
+
+Add checkpoints at the beginning of each level.
+
+---
+
+# 12. TECHNICAL ARCHITECTURE
+
+Use a modular and maintainable Roblox Studio project structure.
+
+Recommended structure:
+
+CASE_FILE_009
+|
+|-- Workspace
+|   |-- Level0_DetectiveHeadquarters
+|   |-- Level1_AbandonedMansion
+|   |-- Level2_MessageArchives
+|   |-- Level3_SecretIdentity
+|   |-- Level4_FoodLaboratory
+|   |-- Level5_SecurityFacility
+|   |-- FinalLevel_EighteenSecrets
+|   |-- InteractiveObjects
+|   |-- NPCs
+|   |-- Checkpoints
+|
+|-- ServerScriptService
+|   |-- GameManager
+|   |-- LevelManager
+|   |-- QuestionManager
+|   |-- PuzzleManager
+|   |-- InventoryManager
+|   |-- EnvelopeManager
+|   |-- BirthdayRevealManager
+|
+|-- ReplicatedStorage
+|   |-- RemoteEvents
+|   |-- Modules
+|   |   |-- QuestionConfig
+|   |   |-- LetterConfig
+|   |   |-- DialogueConfig
+|   |   |-- GameConfig
+|   |-- Assets
+|
+|-- StarterGui
+|   |-- DetectiveHUD
+|   |-- DialogueUI
+|   |-- QuestionUI
+|   |-- InventoryUI
+|   |-- LetterCollectionUI
+|   |-- LetterReadingUI
+|   |-- FinalBirthdayUI
+|
+|-- StarterPlayer
+    |-- StarterPlayerScripts
+        |-- ClientController
+        |-- InteractionController
+
+Use server-authoritative logic for:
+- Question verification.
+- Level progression.
+- Evidence validation.
+- Puzzle completion.
+- Envelope opening.
+- Final reveal activation.
+
+Use RemoteEvents or RemoteFunctions appropriately.
+
+Validate all remote requests on the server.
+
+Avoid trusting client-side values for important game progression.
+
+---
+
+# 13. SINGLE-PLAYER REQUIREMENTS
+
+This is strictly a single-player birthday experience.
+
+Implement:
+- One player per private game session.
+- One detective character.
+- Independent investigation progress.
+- No competing players.
+- No shared puzzle completion.
+- No multiplayer dependencies.
+- No public leaderboard.
+- No unnecessary social gameplay.
+
+The game should be playable through a private Roblox server or private access.
+
+Configure access so the birthday girl can play without random strangers entering.
+
+---
+
+# 14. PROGRESS SAVING AND RECOVERY
+
+Implement reliable progression handling.
+
+Requirements:
+- Track the current unlocked level.
+- Track completed tasks.
+- Track collected clues.
+- Track opened envelopes.
+- Prevent accidental duplicate rewards.
+- Allow revisiting previous letters.
+- Save progress when supported by the published Roblox experience.
+
+For Studio testing, provide a safe development mode that does not require DataStore access.
+
+The game must not lose its progress merely because the player opens and closes an interface.
+
+---
+
+# 15. SOUND AND ATMOSPHERE
+
+Use suitable background audio and effects.
+
+Earlier levels:
+- Rain.
+- Wind.
+- Footsteps.
+- Clock ticking.
+- Door creaking.
+- Suspenseful ambient music.
+- Computer and security sounds.
+
+Puzzle interactions:
+- Key collection sound.
+- Switch activation.
+- Door unlocking.
+- Correct answer sound.
+- Incorrect answer sound.
+
+Final level:
+- Envelope opening sound.
+- Soft paper sounds.
+- Calm ambient background.
+
+Birthday reveal:
+- Celebration music.
+- Confetti sound.
+- Fireworks.
+- Cheerful sound effects.
+
+Use legally usable Roblox audio assets. Do not invent unverified asset IDs.
+
+Provide configurable asset ID fields.
+
+---
+
+# 16. DEVELOPMENT AND DELIVERY REQUIREMENTS
+
+Develop the game in the following order:
+
+PHASE 1:
+Create the Roblox Studio project, folder structure, player setup, and game manager.
+
+PHASE 2:
+Create Level 0 and the reusable interaction system.
+
+PHASE 3:
+Build Level 1 and Level 2, including puzzles and question interfaces.
+
+PHASE 4:
+Build Level 3 and Level 4, including identity investigation and food puzzles.
+
+PHASE 5:
+Build Level 5, including the security facility, obstacle course and five-character password system.
+
+PHASE 6:
+Build the final underground vault, one large crate, and exactly 18 envelopes.
+
+PHASE 7:
+Implement the 18 individual configurable birthday letters.
+
+PHASE 8:
+Implement the birthday transformation, music, decorations, animations and final message.
+
+PHASE 9:
+Test the entire game from beginning to end.
+
+PHASE 10:
+Publish and configure private access.
+
+## Testing checklist
+
+Verify all of the following:
+
+- The player spawns at Detective Headquarters.
+- The opening dialogue works.
+- Q1 accepts 0912.
+- Q1 rejects incorrect answers.
+- Q2 displays YES and NO buttons.
+- Q2 only accepts YES.
+- Q3 displays exactly three single-choice options.
+- Q3 only accepts Missing you.
+- Q4 displays the MOMO hint.
+- Q4 accepts Arjun.
+- Q5 displays YES and NO buttons.
+- Q5 only accepts YES.
+- Q6 accepts exactly UNMUT.
+- Q6 rejects UNMUTE.
+- All six questions are mandatory.
+- Each successful answer unlocks only the next stage.
+- Previous levels cannot be bypassed.
+- Interactive objects work correctly.
+- Puzzles can be completed.
+- Obstacle courses work.
+- Checkpoints work.
+- The final crate contains exactly 18 envelopes.
+- Every envelope opens individually.
+- Every envelope displays the correct friend's name and letter.
+- All 18 envelopes can be opened.
+- The player can revisit opened letters.
+- The birthday reveal only triggers after all 18 envelopes are opened.
+- Birthday decorations remain hidden before the final reveal.
+- The game works without errors in multiplayer-independent single-player testing.
+
+---
+
+# 17. IMPORTANT DEVELOPMENT INSTRUCTIONS
+
+Follow these rules throughout development:
+
+1. Do not change the game title.
+2. Do not change the six questions.
+3. Do not change any of the six expected answers.
+4. Keep Q3 as a single-choice question with exactly three options.
+5. Keep Q1's answer as 0912 in DDMM format.
+6. Keep Q6's answer as UNMUT, exactly five characters.
+7. Create one crate containing exactly 18 envelopes.
+8. Each envelope must contain a complete letter written by a different friend.
+9. Do not substitute individual letters or random characters for actual birthday letters.
+10. Keep the personal letters editable through configuration.
+11. Do not introduce birthday decorations before the final level.
+12. Maintain a mysterious detective atmosphere throughout the investigation.
+13. Keep the game single-player.
+14. Do not omit any level or mandatory question.
+15. Make the game functional, not just visually attractive.
+16. Use modular, reusable and well-commented Luau scripts.
+17. Do not use fake or unverified asset IDs.
+18. Test all progression and interactions.
+
+If any asset or feature cannot be created automatically, provide a precise manual setup procedure.
+
+Do not stop after designing the first level. The objective is to deliver the complete game.
+
+---
+
+# 18. FINAL EXPECTED RESULT
+
+Deliver a fully playable Roblox detective mystery game titled:
+
+**CASE FILE #009**
+
+The birthday girl should experience the following journey:
+
+1. Enter a detective office.
+2. Receive a mysterious investigation.
+3. Investigate an abandoned mansion.
+4. Discover mysterious message records.
+5. Uncover a secret identity.
+6. Investigate a strange food laboratory.
+7. Break through a final security facility.
+8. Answer six mandatory personal questions.
+9. Unlock a secret underground chamber.
+10. Discover one large crate containing 18 sealed envelopes.
+11. Open and read 18 individual letters written by her friends.
+12. Experience an unexpected birthday celebration.
+
+The most important creative requirement:
+
+**The player must think she is solving a mysterious detective case until the very end. Only after discovering and reading all 18 friends' letters should the true birthday surprise be revealed.**
+
+Build the game with attention to atmosphere, storytelling, interaction, puzzle design, technical reliability and emotional impact.
+
+The result should feel like a custom-made detective adventure rather than a generic Roblox obby with birthday decorations.
+
+BEGIN DEVELOPMENT OF CASE FILE #009.

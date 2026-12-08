@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-letter: "Kalam", "Plus Jakarta Sans", cursive, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #17191E;
+    color: #F5F5F5;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-letter {
+    font-family: var(--font-letter);
+  }
+}
+
+/* Custom subtle paper texture for parchment letters */
+.parchment-surface {
+  background-color: #E8DDC5;
+  background-image:
+    radial-gradient(at 20% 20%, rgba(197, 161, 90, 0.14) 0px, transparent 55%),
+    radial-gradient(at 80% 85%, rgba(138, 102, 48, 0.12) 0px, transparent 50%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(90, 68, 38, 0.03) 0px,
+      rgba(90, 68, 38, 0.03) 1px,
+      transparent 1px,
+      transparent 28px
+    );
+}
+
+/* Custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #17191E;
+}
+::-webkit-scrollbar-thumb {
+  background: #2C3748;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A15A;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
